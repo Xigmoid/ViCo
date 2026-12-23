@@ -1,0 +1,7 @@
+# Core dependencies for ViCo (dataset loading + SFT trajectory synthesis)
+openai>=1.0.0
+huggingface_hub>=0.23.0
+requests>=2.28.0
+
+# Tests
+pytest>=7.0.0

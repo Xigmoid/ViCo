@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+.pytest_cache/
+
+# Secrets
+config.local.json
+
+# Downloaded datasets / task files / runtime artifacts (repo root only)
+/data/
+/outputs/
+/workspace/
+*.log
