@@ -188,7 +188,7 @@ def prepare_rl_data(dataset_dir: Optional[Path] = None, out_dir: Optional[Path] 
 def main(argv: Optional[List[str]] = None) -> None:
     parser = argparse.ArgumentParser(description="Build VICO-Train RL parquet files for verl.")
     parser.add_argument("--dataset-dir", default=str(DEFAULT_DATASET_DIR),
-                        help="Local directory of Jax-dan/vico-train (samples.csv + images/).")
+                        help="Local directory of Jax-dan/ViCo-Images (samples.csv + images/).")
     parser.add_argument("--download", action="store_true",
                         help="Download VICO-Train from HuggingFace first (requires huggingface_hub).")
     parser.add_argument("--repo-id", default=HF_REPO_ID, help="HuggingFace dataset repo id.")

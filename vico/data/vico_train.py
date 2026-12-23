@@ -1,4 +1,4 @@
-"""Loader and task builder for the VICO-Train dataset (HuggingFace ``Jax-dan/vico-train``).
+"""Loader and task builder for the ViCo-Images dataset (HuggingFace ``Jax-dan/ViCo-Images``).
 
 Dataset layout::
 
@@ -26,7 +26,7 @@ from typing import Any, Dict, Iterable, List, Optional, Union
 from vico.config import ROOT
 from vico.coding.prompts import VICO_TASK_PROMPT
 
-HF_REPO_ID = 'Jax-dan/vico-train'
+HF_REPO_ID = 'Jax-dan/ViCo-Images'
 DEFAULT_DATASET_DIR = ROOT / 'data' / 'vico-train'
 DEFAULT_TASKS_PATH = ROOT / 'data' / 'tasks' / 'vico_train.json'
 

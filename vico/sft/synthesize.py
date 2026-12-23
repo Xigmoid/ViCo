@@ -20,7 +20,7 @@ either a query string or an object::
     ]
 
 ``vico.data.prepare_tasks`` builds such a file from the HuggingFace dataset
-``Jax-dan/vico-train``.
+``Jax-dan/ViCo-Images``.
 """
 
 from __future__ import annotations
