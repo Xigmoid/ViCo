@@ -2,9 +2,12 @@
 
 **ViCo: Visual-oriented Coding with Self-Reflection for Chart Replication** — Findings of EMNLP 2026
 
+[![EMNLP 2026](https://img.shields.io/badge/EMNLP-2026%20Findings-0f766e)](https://aclanthology.org/events/emnlp-2026/)
 [![Paper](https://img.shields.io/badge/Paper-ACL%20Anthology-9f1d20)](https://aclanthology.org/2026.findings-emnlp.1926/)
 [![Dataset](https://img.shields.io/badge/Dataset-Jax--dan%2Fvico--train-ffcc4d)](https://huggingface.co/datasets/Jax-dan/vico-train)
 [![Trajectories](https://img.shields.io/badge/Trajectories-Pay4Begger%2Fvico--trajectory-624aff)](https://www.modelscope.cn/datasets/Pay4Begger/vico-trajectory)
+
+![ViCo overview: visual coding with self-reflection](docs/teaser.png)
 
 ViCo reformulates chart replication as a multi-turn **coder–verifier self-reflection** process: the agent looks at a reference chart, writes matplotlib code, observes the rendered output, reflects on the visual/execution gaps, and revises the code iteratively. Training has two stages: **Stage-1 self-supervised warm-up (SSFT)** on reflection trajectories, followed by **Stage-2 multi-step RL (MSRL)** with hierarchical credit assignment.
 
@@ -50,6 +53,7 @@ ViCo/
 ├── config.json                          LLM 端点配置模板（无密钥）
 ├── config.local.json.example            密钥配置模板
 ├── docs/
+│   ├── teaser.png                       论文 teaser 图（Overview of visual coding with self-reflection）
 │   ├── pipeline.html                    流水线图（HTML 源文件）
 │   └── pipeline.png                     流水线图（README 中展示的渲染图）
 ├── examples/sample/                     单条样例样本（来自 Jax-dan/vico-train）
