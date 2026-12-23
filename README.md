@@ -2,9 +2,9 @@
 
 **ViCo: Visual-oriented Coding with Self-Reflection for Chart Replication** — *Findings of EMNLP 2026*
 
-[![EMNLP 2026](https://img.shields.io/badge/EMNLP-2026%20Findings-0f766e)](https://aclanthology.org/events/emnlp-2026/)
-[![Paper](https://img.shields.io/badge/Paper-ACL%20Anthology-9f1d20)](https://aclanthology.org/2026.findings-emnlp.1926/)
-[![HuggingFace](https://img.shields.io/badge/-HuggingFace-FDEE21?style=for-the-badge&logo=HuggingFace&logoColor=black)](https://huggingface.co/datasets/Jax-dan/ViCo-Images)
+[![EMNLP 2026](https://img.shields.io/badge/EMNLP-2026%20Findings-0f766e)](https://aclanthology.org/2026.findings-emnlp.1926/)
+[![arXiv](https://img.shields.io/badge/arXiv-B31B1B?logo=arxiv&logoColor=fff&style=flat)](https://arxiv.org/abs/2609.16014)
+[![HuggingFace Dataset](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow)](https://huggingface.co/datasets/Jax-dan/ViCo-Images)
 [![Trajectories](https://img.shields.io/badge/Trajectories-Pay4Begger%2Fvico--trajectory-624aff)](https://www.modelscope.cn/datasets/Pay4Begger/vico-trajectory)
 
 ![ViCo overview: visual coding with self-reflection](docs/teaser.png)
@@ -17,9 +17,9 @@
 
 | Stage | Paper (Internal) | Open-Source Release | Resources & Entry Points |
 | :--- | :--- | :--- | :--- |
-| **1. Data Acquisition** | 60K internal scientific charts | 4,031 high-complexity charts & scripts | [Jax-dan/ViCo-Images](https://huggingface.co/datasets/Jax-dan/ViCo-Images) |
-| **2. Warm-up Training** | MCTS self-supervised trajectories + SFT | 5,000+ GLM-synthesized trajectories (5,333 total) + `ms-swift` SFT | [Pay4Begger/vico-trajectory](https://www.modelscope.cn/datasets/Pay4Begger/vico-trajectory) · `vico/sft/` · `scripts/run_sft.sh` |
-| **3. Reinforcement Learning** | 10K unlabeled charts + counterfactual multi-step PPO + HHLG reward | Unlabeled charts + **standard GRPO** (custom reward omitted) | `scripts/run_grpo.sh` · [Xigmoid/agentic-verl](https://github.com/Xigmoid/agentic-verl) |
+| **1. Data Acquisition** | 60K internal scientific charts | 4,031 high-complexity charts & scripts | 🤗 [Jax-dan/ViCo-Images](https://huggingface.co/datasets/Jax-dan/ViCo-Images) |
+| **2. Warm-up Training** | MCTS self-supervised trajectories + SFT | 5,000+ GLM-synthesized trajectories (5,333 total) + `ms-swift` SFT | 🎯 [Pay4Begger/vico-trajectory](https://www.modelscope.cn/datasets/Pay4Begger/vico-trajectory) · `vico/sft/` · `scripts/run_sft.sh` |
+| **3. Reinforcement Learning** | 10K unlabeled charts + counterfactual multi-step PPO + HHLG reward | Unlabeled charts + **standard GRPO** (custom reward omitted) | ⚙️ [Xigmoid/agentic-verl](https://github.com/Xigmoid/agentic-verl) · `scripts/run_grpo.sh` |
 
 ## Installation
 
@@ -40,7 +40,7 @@ To reproduce trajectory synthesis locally, ensure standard scientific plotting l
 
 ## 1. Data Acquisition
 
-**HuggingFace Dataset**: <https://huggingface.co/datasets/Jax-dan/ViCo-Images>
+🤗 **HuggingFace Dataset**: <https://huggingface.co/datasets/Jax-dan/ViCo-Images>
 
 `ViCo-Images` comprises **4,031 high-complexity scientific chart replication instances** (complexity $\ge 7$, visual fidelity $\ge 8$), containing reference figures (`images/<image_uid>.png`), self-contained executable `matplotlib` scripts (`codes/<image_uid>.py`), and structured metadata (`samples.csv`, `layout_groups.json`).
 
@@ -68,7 +68,7 @@ Stage-1 warm-up consists of two steps: acquiring multi-turn reflection trajector
 
 #### Option A (Recommended): Download Pre-Synthesized Trajectories from ModelScope
 
-**ModelScope Dataset**: <https://www.modelscope.cn/datasets/Pay4Begger/vico-trajectory>
+🎯 **ModelScope Dataset**: <https://www.modelscope.cn/datasets/Pay4Begger/vico-trajectory>
 
 We release **5,333** multi-turn coder–verifier reflection trajectories synthesized using GLM-family and multimodal models (**4,067** high-quality trajectories with `status == "finished"` and `approved == True`), organized as line-aligned `metadata.jsonl`, `train.jsonl`, and `images/`:
 
