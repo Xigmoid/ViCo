@@ -44,8 +44,6 @@
     width: 4px;
     background: var(--accent);
   }
-  .card.todo { border-style: dashed; border-color: #cbd5e1; background: #f8fafc; }
-  .card.todo::before { background: #94a3b8; }
   .head { display: flex; align-items: center; gap: 7px; }
   .num {
     flex: none;
@@ -58,7 +56,6 @@
     line-height: 1;
     display: flex; align-items: center; justify-content: center;
   }
-  .todo .num { background: #94a3b8; }
   .title { font-size: 15.5px; font-weight: 700; line-height: 1.2; letter-spacing: -.01em; white-space: nowrap; }
   .desc {
     margin-top: 4px;
@@ -79,7 +76,6 @@
     color: var(--accent);
     white-space: nowrap;
   }
-  .todo .pill { background: #eef2f7; border-color: #cbd5e1; color: #64748b; }
   .path {
     margin-top: auto;
     font-family: "SF Mono", ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
@@ -118,11 +114,11 @@
       <div class="pills"><span class="pill">metadata.jsonl</span><span class="pill">train.jsonl</span></div>
       <div class="path">Pay4Begger/vico-trajectory</div>
     </div>
-    <div class="card todo" style="left:906px;width:270px;--accent:#94a3b8;--tint:#eef2f7;">
+    <div class="card" style="left:906px;width:270px;--accent:#0f766e;--tint:#f0fdfa;">
       <div class="head"><span class="num">4</span><span class="title">RL 训练</span></div>
-      <div class="desc">Stage-2 Multi-step RL：反事实基线 / 分层 Shapley 信用分配</div>
-      <div class="pills"><span class="pill">TODO</span></div>
-      <div class="path">rl/README.md</div>
+      <div class="desc">verl GRPO：执行反馈 + 视觉相似度奖励</div>
+      <div class="pills"><span class="pill">GRPO</span><span class="pill">AgentLoop</span><span class="pill">DINOv2 + SSIM</span></div>
+      <div class="path">vico/rl · run_grpo.sh</div>
     </div>
 
     <svg class="arrow" style="left:277px;" width="18" height="20" viewBox="0 0 18 20" fill="none">
@@ -146,11 +142,11 @@
     <svg class="arrow" style="left:885px;" width="18" height="20" viewBox="0 0 18 20" fill="none">
       <defs>
         <linearGradient id="g2" x1="0" y1="10" x2="18" y2="10" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stop-color="#c2410c"/><stop offset="1" stop-color="#94a3b8"/>
+          <stop offset="0" stop-color="#c2410c"/><stop offset="1" stop-color="#0f766e"/>
         </linearGradient>
       </defs>
       <path d="M0,10 H11" stroke="url(#g2)" stroke-width="2" stroke-linecap="round"/>
-      <path d="M9.5,5.5 L16,10 L9.5,14.5" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M9.5,5.5 L16,10 L9.5,14.5" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
   </div>
 </div>

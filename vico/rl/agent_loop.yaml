@@ -1,0 +1,5 @@
+# Custom AgentLoop registry for ViCo Stage-2 RL.
+# The module must be importable inside every Ray worker (PYTHONPATH includes the
+# repository root, see scripts/run_grpo.sh).
+- name: vico_agent
+  _target_: vico.rl.agent_loop.ViCoAgentLoop

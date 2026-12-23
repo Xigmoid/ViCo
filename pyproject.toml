@@ -17,9 +17,27 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=7.0.0"]
+# Stage-2 RL extras on top of a GPU verl + vLLM environment
+# (see requirements-rl.txt and the RL section of the README)
+rl = [
+    "matplotlib>=3.7",
+    "pillow>=9.0",
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "torch>=2.4",
+    "transformers>=4.45",
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "omegaconf>=2.3",
+    "aiohttp>=3.8",
+    "httpx>=0.24",
+]
 
 [tool.setuptools.packages.find]
 include = ["vico*"]
+
+[tool.setuptools.package-data]
+"vico.rl" = ["*.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

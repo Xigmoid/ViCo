@@ -1,0 +1,19 @@
+# Extra dependencies for Stage-2 RL (vico/rl) on top of requirements.txt.
+#
+# These must be installed in a GPU environment that also provides:
+#   - verl (with verl.experimental.agent_loop and verl.trainer.main_ppo),
+#     see https://github.com/volcengine/verl for the matching torch/vllm setup
+#   - vLLM (served through verl's async rollout engine)
+# Install verl/vLLM following their official instructions, then:
+#   pip install -r requirements-rl.txt
+matplotlib>=3.7
+pillow>=9.0
+numpy>=1.24
+opencv-python>=4.8
+torch>=2.4
+transformers>=4.45
+pandas>=2.0
+pyarrow>=14.0
+omegaconf>=2.3
+aiohttp>=3.8
+httpx>=0.24
